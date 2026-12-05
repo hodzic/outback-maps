@@ -2,7 +2,7 @@
  "app": "Outback",
  "kind": "map-library",
  "version": 1,
- "updated": "2026-10-28",
+ "updated": "2026-12-05",
  "maps": [
   {
    "id": "tomales-bay",
@@ -266,6 +266,31 @@
    "url": "https://www.parks.ca.gov/pages/517/files/mtdiablobrochure.pdf",
    "added": "2026-10-28",
    "updated": "2026-10-28"
+  },
+  {
+   "id": "keswick",
+   "name": "Keswick Area trails",
+   "image": "maps/keswick.jpg",
+   "geopdf": "maps/keswick.pdf",
+   "thumb": "thumbs/keswick.jpg",
+   "size": 314446,
+   "width": 1546,
+   "height": 2000,
+   "topLeft": [
+    40.73134085,
+    -122.5102271
+   ],
+   "topRight": [
+    40.73176335,
+    -122.38144992
+   ],
+   "bottomLeft": [
+    40.59091702,
+    -122.5096725
+   ],
+   "source": "Bureau of Land Management, Redding Field Office",
+   "license": "Public domain (US federal work)",
+   "added": "2026-12-05"
   }
  ]
 }
